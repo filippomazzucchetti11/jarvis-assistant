@@ -301,7 +301,44 @@ button:hover {
 .task {
   border-color: rgba(53,234,255,.3);
   background: rgba(7,25,40,.8);
-}</style></head><body><main><header><div><div class="brand">J.A.R.V.I.S.</div><div class="tiny">PERSONAL ASSISTANT · MOBILE CONSOLE</div></div><div class="status" id="connectionStatus">● CONTROLLO...</div></header>
+}</
+/* ARC REACTOR - CINEMATIC EDITION */
+
+.core {
+  background:
+    radial-gradient(circle,
+      #eaffff 0%,
+      #53eaff 12%,
+      #087dff 35%,
+      #071522 68%);
+  border: 2px solid rgba(83,234,255,.7);
+  border-radius: 50%;
+  box-shadow:
+    0 0 20px #53eaff,
+    0 0 45px rgba(8,125,255,.65),
+    inset 0 0 25px rgba(83,234,255,.5);
+}
+
+.ring {
+  position: absolute;
+  width: 145px;
+  height: 145px;
+  inset: 0;
+  margin: auto;
+  border: 4px solid #53eaff;
+  border-left-color: #ff263d;
+  border-bottom-color: #ff263d;
+  border-radius: 50%;
+  box-shadow:
+    0 0 18px #53eaff,
+    0 0 35px rgba(255,38,61,.45);
+  animation: jarvisSpin 5s linear infinite;
+}
+
+.orb {
+  animation: jarvisPulse 2s ease-in-out infinite;
+}
+</style></head><body><main><header><div><div class="brand">J.A.R.V.I.S.</div><div class="tiny">PERSONAL ASSISTANT · MOBILE CONSOLE</div></div><div class="status" id="connectionStatus">● CONTROLLO...</div></header>
 <div class="hero"><div class="core"><div class="ring"></div><div class="orb"></div><label>INTERFACCIA NEURALE · PRONTO</label></div><div style="display:grid;gap:9px;align-content:center"><div class="metrics"><div class="metric"><strong id="clock">--:--</strong><span>ORA LOCALE</span></div><div class="metric"><strong id="taskCount">0</strong><span>ATTIVITÀ</span></div><div class="metric"><strong id="noteCount">0</strong><span>NOTE</span></div></div><section class="panel"><h2>STATO DEL SISTEMA</h2><div class="tiny">Interfaccia inizializzata.</div><div class="tiny">Memoria browser: <b id="storage">in attesa</b></div><div class="tiny">AI remota: <b>non collegata</b></div><div class="note">Prototipo iniziale. Per un’AI avanzata servirà un backend HTTPS sicuro; non inserire chiavi API in questo file.</div></section></div></div>
 <div class="sections"><section class="panel"><h2>CHAT CON JARVIS</h2><div class="chatlog" id="chat"></div><form id="chatForm" class="controls"><input id="message" placeholder="Scriva un comando…" autocomplete="off" required><button>Invia</button></form><div class="row"><button type="button" id="voice">🎙 Voce</button><button type="button" id="clear">Pulisci chat</button></div><p class="tiny">La dettatura dipende dal browser. In alternativa usi il microfono della tastiera iOS.</p></section>
 <section class="panel"><h2>NOTE / MEMORIA LOCALE</h2><form id="noteForm"><input id="noteText" placeholder="Aggiungi una nota…" required><div class="row"><button>Salva nota</button></div></form><div id="notes"></div></section>
